@@ -1,0 +1,73 @@
+Additional styles for dynamic content
+
+/* Skill progress bars with specific widths for student portfolio */
+.skill-category:nth-child(1) .skill-item:nth-child(1) .skill-progress {
+    width: 85%; /* Python */
+}
+
+.skill-category:nth-child(1) .skill-item:nth-child(2) .skill-progress {
+    width: 80%; /* Java */
+}
+
+.skill-category:nth-child(1) .skill-item:nth-child(3) .skill-progress {
+    width: 75%; /* C++ */
+}
+
+.skill-category:nth-child(2) .skill-item:nth-child(1) .skill-progress {
+    width: 90%; /* HTML5 & CSS3 */
+}
+
+.skill-category:nth-child(2) .skill-item:nth-child(2) .skill-progress {
+    width: 80%; /* JavaScript */
+}
+
+.skill-category:nth-child(2) .skill-item:nth-child(3) .skill-progress {
+    width: 70%; /* React.js */
+}
+
+.skill-category:nth-child(3) .skill-item:nth-child(1) .skill-progress {
+    width: 75%; /* SQL & MySQL */
+}
+
+.skill-category:nth-child(3) .skill-item:nth-child(2) .skill-progress {
+    width: 85%; /* Git & GitHub */
+}
+
+.skill-category:nth-child(3) .skill-item:nth-child(3) .skill-progress {
+    width: 80%; /* Data Structures */
+}
+
+/* Animation for skill bars */
+@keyframes fillProgress {
+    from {
+        width: 0%;
+    }
+}
+
+.skill-progress {
+    animation: fillProgress 2s ease-in-out;
+}
+
+/* Additional student-themed styling */
+.stat-item {
+    background: linear-gradient(135deg, var(--card-bg), rgba(99, 102, 241, 0.1));
+    border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.project-card {
+    background: linear-gradient(135deg, var(--card-bg), rgba(139, 92, 246, 0.05));
+    border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+/* Add some academic flair */
+.hero-image::after {
+    content: '🎓';
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 2rem;
+    background: var(--primary-color);
+    padding: 10px;
+    border-radius: 50%;
+    opacity: 0.9;
+}
